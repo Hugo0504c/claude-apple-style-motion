@@ -6,6 +6,17 @@ The skill defines **only the animation style**. You choose the format, length, b
 
 ---
 
+## Preview
+
+Frames from the example video (an ad for the SurfMates website), in both themes.
+
+<p align="center">
+  <img src="assets/screenshots/dark-02-map.png" width="200" alt="Dark theme: map with nearby surfers">
+  <img src="assets/screenshots/dark-03-trip-card.png" width="200" alt="Dark theme: surf trip card">
+  <img src="assets/screenshots/light-02-map.png" width="200" alt="Light theme: map with nearby surfers">
+  <img src="assets/screenshots/light-03-trip-card.png" width="200" alt="Light theme: surf trip card">
+</p>
+
 ## What it does
 
 - Large, clean typography (Inter / Inter Display)
@@ -71,6 +82,8 @@ git clone https://github.com/YOUR_USERNAME/claude-apple-style-motion.git \
 claude-apple-style-motion/
 ├── SKILL.md                 # Instructions and style guide for Claude
 ├── README.md
+├── assets/
+│   └── screenshots/         # Preview frames used in this README
 └── scripts/
     ├── render_oscuro.py     # Animation engine, dark theme (SurfMates example)
     ├── render_claro.py      # Animation engine, light theme (SurfMates example)
